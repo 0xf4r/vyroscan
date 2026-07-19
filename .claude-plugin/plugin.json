@@ -1,0 +1,19 @@
+{
+  "name": "vyroscan",
+  "version": "1.0.0",
+  "description": "Vyroscan by Vyrovo — security auditor and secure-by-default coding guide for AI-built (\"vibe-coded\") apps. Catches the access-control, secret-exposure, injection, and supply-chain mistakes AI code generators repeatedly ship.",
+  "author": "0xf4r",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "vibe-coding",
+    "vibecoded",
+    "code-audit",
+    "appsec",
+    "owasp",
+    "pentest",
+    "secure-coding",
+    "supabase",
+    "ai-generated-code"
+  ]
+}

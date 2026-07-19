@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Editor / OS
+.idea/
+.vscode/
+*.log
+
+# Local security reports produced by /vyroscan-audit
+security/
